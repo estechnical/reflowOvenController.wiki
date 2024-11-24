@@ -57,5 +57,5 @@ While having a fixed voltage reference, I think the ADC error would be smaller w
 
 Finally, the microcontroller I have is the PIC32MX170F256B.
 
-![PIC32MX170F256B](https://www.microchip.com/content/dam/mchp/mrt-dam/ic-images/ssop/28-lead-n2x/PIC32MX170F256B-N2X-Regular.jpg)
+![](https://pbs.twimg.com/media/GdK0nmgWwAA4gnT?format=png&name=900x900)
 
